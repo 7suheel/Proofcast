@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T01:38:14.170249Z",
- "n_forecasts": 866,
- "n_resolved": 516,
+ "generated_at": "2026-12-19T01:29:39.791722Z",
+ "n_forecasts": 892,
+ "n_resolved": 542,
  "n_void": 0,
  "setups": [
   {
@@ -12,11 +12,11 @@
     "setup": "baseline:momentum",
     "asset": null,
     "horizon_days": null,
-    "n_forecasts": 866,
-    "n_resolved": 516,
-    "brier": 0.27015,
-    "log_score": -0.73514,
-    "hit_rate": 0.4855,
+    "n_forecasts": 892,
+    "n_resolved": 542,
+    "brier": 0.27032,
+    "log_score": -0.73548,
+    "hit_rate": 0.4788,
     "calibration": [
      {
       "lower": 0.0,
@@ -42,30 +42,30 @@
      {
       "lower": 0.3,
       "upper": 0.4,
-      "n": 29,
-      "mean_probability": 0.38865172413793103,
-      "observed_frequency": 0.10344827586206896
+      "n": 30,
+      "mean_probability": 0.38877666666666666,
+      "observed_frequency": 0.1
      },
      {
       "lower": 0.4,
       "upper": 0.5,
-      "n": 194,
-      "mean_probability": 0.4589685567010309,
-      "observed_frequency": 0.28865979381443296
+      "n": 203,
+      "mean_probability": 0.4593354679802955,
+      "observed_frequency": 0.30049261083743845
      },
      {
       "lower": 0.5,
       "upper": 0.6,
-      "n": 165,
-      "mean_probability": 0.54208,
-      "observed_frequency": 0.3393939393939394
+      "n": 177,
+      "mean_probability": 0.5426593220338983,
+      "observed_frequency": 0.327683615819209
      },
      {
       "lower": 0.6,
       "upper": 0.7,
-      "n": 125,
-      "mean_probability": 0.6422512,
-      "observed_frequency": 0.24
+      "n": 129,
+      "mean_probability": 0.6423728682170543,
+      "observed_frequency": 0.24806201550387597
      },
      {
       "lower": 0.7,
@@ -96,8 +96,8 @@
      "setup": "baseline:always_50",
      "asset": null,
      "horizon_days": null,
-     "n_forecasts": 866,
-     "n_resolved": 516,
+     "n_forecasts": 892,
+     "n_resolved": 542,
      "brier": 0.25,
      "log_score": -0.69315,
      "hit_rate": 0.5,
@@ -140,9 +140,9 @@
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 516,
+       "n": 542,
        "mean_probability": 0.5,
-       "observed_frequency": 0.2810077519379845
+       "observed_frequency": 0.28413284132841327
       },
       {
        "lower": 0.6,
@@ -179,11 +179,11 @@
      "setup": "baseline:base_rate",
      "asset": null,
      "horizon_days": null,
-     "n_forecasts": 866,
-     "n_resolved": 516,
-     "brier": 0.27915,
-     "log_score": -0.75241,
-     "hit_rate": 0.3527,
+     "n_forecasts": 892,
+     "n_resolved": 542,
+     "brier": 0.27946,
+     "log_score": -0.75305,
+     "hit_rate": 0.3524,
      "calibration": [
       {
        "lower": 0.0,
@@ -216,23 +216,23 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 53,
-       "mean_probability": 0.4823754716981132,
-       "observed_frequency": 0.1509433962264151
+       "n": 55,
+       "mean_probability": 0.48240181818181815,
+       "observed_frequency": 0.16363636363636364
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 394,
-       "mean_probability": 0.5538527918781726,
-       "observed_frequency": 0.30710659898477155
+       "n": 411,
+       "mean_probability": 0.5539034063260341,
+       "observed_frequency": 0.30900243309002434
       },
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 69,
-       "mean_probability": 0.6311115942028985,
-       "observed_frequency": 0.2318840579710145
+       "n": 76,
+       "mean_probability": 0.6309934210526316,
+       "observed_frequency": 0.23684210526315788
       },
       {
        "lower": 0.7,
@@ -262,11 +262,11 @@
      "setup": "baseline:momentum",
      "asset": null,
      "horizon_days": null,
-     "n_forecasts": 866,
-     "n_resolved": 516,
-     "brier": 0.27015,
-     "log_score": -0.73514,
-     "hit_rate": 0.4855,
+     "n_forecasts": 892,
+     "n_resolved": 542,
+     "brier": 0.27032,
+     "log_score": -0.73548,
+     "hit_rate": 0.4788,
      "calibration": [
       {
        "lower": 0.0,
@@ -292,30 +292,30 @@
       {
        "lower": 0.3,
        "upper": 0.4,
-       "n": 29,
-       "mean_probability": 0.38865172413793103,
-       "observed_frequency": 0.10344827586206896
+       "n": 30,
+       "mean_probability": 0.38877666666666666,
+       "observed_frequency": 0.1
       },
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 194,
-       "mean_probability": 0.4589685567010309,
-       "observed_frequency": 0.28865979381443296
+       "n": 203,
+       "mean_probability": 0.4593354679802955,
+       "observed_frequency": 0.30049261083743845
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 165,
-       "mean_probability": 0.54208,
-       "observed_frequency": 0.3393939393939394
+       "n": 177,
+       "mean_probability": 0.5426593220338983,
+       "observed_frequency": 0.327683615819209
       },
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 125,
-       "mean_probability": 0.6422512,
-       "observed_frequency": 0.24
+       "n": 129,
+       "mean_probability": 0.6423728682170543,
+       "observed_frequency": 0.24806201550387597
       },
       {
        "lower": 0.7,
@@ -347,11 +347,11 @@
      "setup": "baseline:momentum",
      "asset": "AAPL",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.29091,
-     "log_score": -0.77976,
-     "hit_rate": 0.4444,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.29556,
+     "log_score": -0.7894,
+     "hit_rate": 0.4211,
      "calibration": [
       {
        "lower": 0.0,
@@ -391,16 +391,16 @@
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 14,
-       "mean_probability": 0.5503,
-       "observed_frequency": 0.5714285714285714
+       "n": 15,
+       "mean_probability": 0.5495866666666667,
+       "observed_frequency": 0.5333333333333333
       },
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 19,
-       "mean_probability": 0.6563263157894736,
-       "observed_frequency": 0.42105263157894735
+       "n": 20,
+       "mean_probability": 0.6576850000000001,
+       "observed_frequency": 0.4
       },
       {
        "lower": 0.7,
@@ -430,11 +430,11 @@
      "setup": "baseline:momentum",
      "asset": "AMZN",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.31402,
-     "log_score": -0.82573,
-     "hit_rate": 0.3333,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.3081,
+     "log_score": -0.81357,
+     "hit_rate": 0.3421,
      "calibration": [
       {
        "lower": 0.0,
@@ -467,9 +467,9 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 5,
-       "mean_probability": 0.4779,
-       "observed_frequency": 0.4
+       "n": 6,
+       "mean_probability": 0.48069999999999996,
+       "observed_frequency": 0.5
       },
       {
        "lower": 0.5,
@@ -481,9 +481,9 @@
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 20,
-       "mean_probability": 0.64459,
-       "observed_frequency": 0.25
+       "n": 21,
+       "mean_probability": 0.6432,
+       "observed_frequency": 0.2857142857142857
       },
       {
        "lower": 0.7,
@@ -513,11 +513,11 @@
      "setup": "baseline:momentum",
      "asset": "BTC",
      "horizon_days": null,
-     "n_forecasts": 90,
-     "n_resolved": 53,
-     "brier": 0.23001,
-     "log_score": -0.65305,
-     "hit_rate": 0.7736,
+     "n_forecasts": 92,
+     "n_resolved": 55,
+     "brier": 0.23152,
+     "log_score": -0.65608,
+     "hit_rate": 0.7636,
      "calibration": [
       {
        "lower": 0.0,
@@ -550,15 +550,15 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 45,
-       "mean_probability": 0.4590066666666667,
-       "observed_frequency": 0.08888888888888889
+       "n": 46,
+       "mean_probability": 0.4590065217391304,
+       "observed_frequency": 0.08695652173913043
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 8,
-       "mean_probability": 0.5176000000000001,
+       "n": 9,
+       "mean_probability": 0.5241222222222223,
        "observed_frequency": 0.0
       },
       {
@@ -596,11 +596,11 @@
      "setup": "baseline:momentum",
      "asset": "ETH",
      "horizon_days": null,
-     "n_forecasts": 90,
-     "n_resolved": 53,
-     "brier": 0.22187,
-     "log_score": -0.63667,
-     "hit_rate": 0.8113,
+     "n_forecasts": 92,
+     "n_resolved": 55,
+     "brier": 0.22104,
+     "log_score": -0.635,
+     "hit_rate": 0.8182,
      "calibration": [
       {
        "lower": 0.0,
@@ -633,16 +633,16 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 47,
-       "mean_probability": 0.4485936170212766,
-       "observed_frequency": 0.0851063829787234
+       "n": 48,
+       "mean_probability": 0.4484958333333333,
+       "observed_frequency": 0.08333333333333333
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 6,
-       "mean_probability": 0.5277833333333333,
-       "observed_frequency": 0.0
+       "n": 7,
+       "mean_probability": 0.5312,
+       "observed_frequency": 0.14285714285714285
       },
       {
        "lower": 0.6,
@@ -679,11 +679,11 @@
      "setup": "baseline:momentum",
      "asset": "GOOGL",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.2937,
-     "log_score": -0.78305,
-     "hit_rate": 0.2778,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.29282,
+     "log_score": -0.78118,
+     "hit_rate": 0.2632,
      "calibration": [
       {
        "lower": 0.0,
@@ -716,16 +716,16 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 5,
-       "mean_probability": 0.47478,
-       "observed_frequency": 0.8
+       "n": 6,
+       "mean_probability": 0.47541666666666665,
+       "observed_frequency": 0.8333333333333334
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 19,
-       "mean_probability": 0.5327894736842105,
-       "observed_frequency": 0.3684210526315789
+       "n": 20,
+       "mean_probability": 0.5327200000000001,
+       "observed_frequency": 0.35
       },
       {
        "lower": 0.6,
@@ -762,11 +762,11 @@
      "setup": "baseline:momentum",
      "asset": "JPM",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.32938,
-     "log_score": -0.85638,
-     "hit_rate": 0.2778,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.32688,
+     "log_score": -0.8512,
+     "hit_rate": 0.2895,
      "calibration": [
       {
        "lower": 0.0,
@@ -799,16 +799,16 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 10,
-       "mean_probability": 0.47767,
-       "observed_frequency": 0.4
+       "n": 11,
+       "mean_probability": 0.4765727272727273,
+       "observed_frequency": 0.36363636363636365
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 8,
-       "mean_probability": 0.5383,
-       "observed_frequency": 0.5
+       "n": 9,
+       "mean_probability": 0.5439444444444445,
+       "observed_frequency": 0.4444444444444444
       },
       {
        "lower": 0.6,
@@ -845,11 +845,11 @@
      "setup": "baseline:momentum",
      "asset": "KO",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.28331,
-     "log_score": -0.76258,
-     "hit_rate": 0.3611,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.28861,
+     "log_score": -0.77358,
+     "hit_rate": 0.3421,
      "calibration": [
       {
        "lower": 0.0,
@@ -889,16 +889,16 @@
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 8,
-       "mean_probability": 0.553175,
-       "observed_frequency": 0.25
+       "n": 9,
+       "mean_probability": 0.5538666666666666,
+       "observed_frequency": 0.2222222222222222
       },
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 21,
-       "mean_probability": 0.652447619047619,
-       "observed_frequency": 0.47619047619047616
+       "n": 22,
+       "mean_probability": 0.6534636363636364,
+       "observed_frequency": 0.45454545454545453
       },
       {
        "lower": 0.7,
@@ -928,11 +928,11 @@
      "setup": "baseline:momentum",
      "asset": "META",
      "horizon_days": null,
-     "n_forecasts": 56,
-     "n_resolved": 33,
-     "brier": 0.25197,
-     "log_score": -0.69752,
-     "hit_rate": 0.5758,
+     "n_forecasts": 58,
+     "n_resolved": 35,
+     "brier": 0.2483,
+     "log_score": -0.69006,
+     "hit_rate": 0.6,
      "calibration": [
       {
        "lower": 0.0,
@@ -972,16 +972,16 @@
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 21,
-       "mean_probability": 0.5341857142857143,
-       "observed_frequency": 0.7142857142857143
+       "n": 22,
+       "mean_probability": 0.5338409090909091,
+       "observed_frequency": 0.7272727272727273
       },
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 9,
-       "mean_probability": 0.6295999999999999,
-       "observed_frequency": 0.4444444444444444
+       "n": 10,
+       "mean_probability": 0.62774,
+       "observed_frequency": 0.5
       },
       {
        "lower": 0.7,
@@ -1011,11 +1011,11 @@
      "setup": "baseline:momentum",
      "asset": "MSFT",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.33216,
-     "log_score": -0.86229,
-     "hit_rate": 0.125,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.33067,
+     "log_score": -0.85914,
+     "hit_rate": 0.1184,
      "calibration": [
       {
        "lower": 0.0,
@@ -1055,9 +1055,9 @@
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 17,
-       "mean_probability": 0.5287411764705883,
-       "observed_frequency": 0.11764705882352941
+       "n": 19,
+       "mean_probability": 0.5308947368421052,
+       "observed_frequency": 0.10526315789473684
       },
       {
        "lower": 0.6,
@@ -1094,11 +1094,11 @@
      "setup": "baseline:momentum",
      "asset": "NVDA",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.27541,
-     "log_score": -0.74511,
-     "hit_rate": 0.4722,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.27568,
+     "log_score": -0.74561,
+     "hit_rate": 0.4474,
      "calibration": [
       {
        "lower": 0.0,
@@ -1131,16 +1131,16 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 18,
-       "mean_probability": 0.4871055555555555,
-       "observed_frequency": 0.16666666666666666
+       "n": 19,
+       "mean_probability": 0.4867842105263158,
+       "observed_frequency": 0.21052631578947367
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 15,
-       "mean_probability": 0.5521066666666666,
-       "observed_frequency": 0.13333333333333333
+       "n": 16,
+       "mean_probability": 0.55136875,
+       "observed_frequency": 0.125
       },
       {
        "lower": 0.6,
@@ -1177,11 +1177,11 @@
      "setup": "baseline:momentum",
      "asset": "SOL",
      "horizon_days": null,
-     "n_forecasts": 90,
-     "n_resolved": 53,
-     "brier": 0.19503,
-     "log_score": -0.58166,
-     "hit_rate": 0.8113,
+     "n_forecasts": 92,
+     "n_resolved": 55,
+     "brier": 0.19582,
+     "log_score": -0.58325,
+     "hit_rate": 0.8,
      "calibration": [
       {
        "lower": 0.0,
@@ -1207,16 +1207,16 @@
       {
        "lower": 0.3,
        "upper": 0.4,
-       "n": 29,
-       "mean_probability": 0.38865172413793103,
-       "observed_frequency": 0.10344827586206896
+       "n": 30,
+       "mean_probability": 0.38877666666666666,
+       "observed_frequency": 0.1
       },
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 22,
-       "mean_probability": 0.4329227272727273,
-       "observed_frequency": 0.22727272727272727
+       "n": 23,
+       "mean_probability": 0.43457826086956525,
+       "observed_frequency": 0.2608695652173913
       },
       {
        "lower": 0.5,
@@ -1260,11 +1260,11 @@
      "setup": "baseline:momentum",
      "asset": "TSLA",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.28953,
-     "log_score": -0.77338,
-     "hit_rate": 0.3056,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.29142,
+     "log_score": -0.77715,
+     "hit_rate": 0.2895,
      "calibration": [
       {
        "lower": 0.0,
@@ -1297,16 +1297,16 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 12,
-       "mean_probability": 0.4554916666666667,
-       "observed_frequency": 0.8333333333333334
+       "n": 13,
+       "mean_probability": 0.4537846153846154,
+       "observed_frequency": 0.8461538461538461
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 17,
-       "mean_probability": 0.5549,
-       "observed_frequency": 0.47058823529411764
+       "n": 18,
+       "mean_probability": 0.5559722222222222,
+       "observed_frequency": 0.4444444444444444
       },
       {
        "lower": 0.6,
@@ -1343,11 +1343,11 @@
      "setup": "baseline:momentum",
      "asset": "XOM",
      "horizon_days": null,
-     "n_forecasts": 60,
-     "n_resolved": 36,
-     "brier": 0.28031,
-     "log_score": -0.75425,
-     "hit_rate": 0.3056,
+     "n_forecasts": 62,
+     "n_resolved": 38,
+     "brier": 0.2787,
+     "log_score": -0.75101,
+     "hit_rate": 0.3158,
      "calibration": [
       {
        "lower": 0.0,
@@ -1380,16 +1380,16 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 16,
-       "mean_probability": 0.45483125,
-       "observed_frequency": 0.5625
+       "n": 17,
+       "mean_probability": 0.4562,
+       "observed_frequency": 0.5294117647058824
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 19,
-       "mean_probability": 0.5559052631578948,
-       "observed_frequency": 0.21052631578947367
+       "n": 20,
+       "mean_probability": 0.5541349999999999,
+       "observed_frequency": 0.2
       },
       {
        "lower": 0.6,
@@ -1428,11 +1428,11 @@
      "setup": "baseline:momentum",
      "asset": null,
      "horizon_days": 7,
-     "n_forecasts": 433,
-     "n_resolved": 372,
-     "brier": 0.264,
-     "log_score": -0.72209,
-     "hit_rate": 0.4879,
+     "n_forecasts": 446,
+     "n_resolved": 385,
+     "brier": 0.26399,
+     "log_score": -0.72202,
+     "hit_rate": 0.4792,
      "calibration": [
       {
        "lower": 0.0,
@@ -1465,23 +1465,23 @@
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 156,
-       "mean_probability": 0.4592346153846154,
-       "observed_frequency": 0.3525641025641026
+       "n": 162,
+       "mean_probability": 0.4596592592592592,
+       "observed_frequency": 0.37037037037037035
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 119,
-       "mean_probability": 0.543036974789916,
-       "observed_frequency": 0.35294117647058826
+       "n": 125,
+       "mean_probability": 0.5429639999999999,
+       "observed_frequency": 0.344
       },
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 77,
-       "mean_probability": 0.6319311688311687,
-       "observed_frequency": 0.2727272727272727
+       "n": 78,
+       "mean_probability": 0.6316628205128205,
+       "observed_frequency": 0.28205128205128205
       },
       {
        "lower": 0.7,
@@ -1511,11 +1511,11 @@
      "setup": "baseline:momentum",
      "asset": null,
      "horizon_days": 30,
-     "n_forecasts": 433,
-     "n_resolved": 144,
-     "brier": 0.28602,
-     "log_score": -0.76885,
-     "hit_rate": 0.4792,
+     "n_forecasts": 446,
+     "n_resolved": 157,
+     "brier": 0.28585,
+     "log_score": -0.76848,
+     "hit_rate": 0.4777,
      "calibration": [
       {
        "lower": 0.0,
@@ -1541,30 +1541,30 @@
       {
        "lower": 0.3,
        "upper": 0.4,
-       "n": 9,
-       "mean_probability": 0.3954666666666667,
+       "n": 10,
+       "mean_probability": 0.39516,
        "observed_frequency": 0.0
       },
       {
        "lower": 0.4,
        "upper": 0.5,
-       "n": 38,
-       "mean_probability": 0.4578763157894737,
-       "observed_frequency": 0.02631578947368421
+       "n": 41,
+       "mean_probability": 0.4580560975609756,
+       "observed_frequency": 0.024390243902439025
       },
       {
        "lower": 0.5,
        "upper": 0.6,
-       "n": 46,
-       "mean_probability": 0.5396043478260869,
-       "observed_frequency": 0.30434782608695654
+       "n": 52,
+       "mean_probability": 0.541926923076923,
+       "observed_frequency": 0.28846153846153844
       },
       {
        "lower": 0.6,
        "upper": 0.7,
-       "n": 48,
-       "mean_probability": 0.65880625,
-       "observed_frequency": 0.1875
+       "n": 51,
+       "mean_probability": 0.6587529411764707,
+       "observed_frequency": 0.19607843137254902
       },
       {
        "lower": 0.7,
